@@ -1,68 +1,157 @@
+
 <div align="center">
 
-<!-- Animated Capsule Banner Header -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:4F46E5,50:7C3AED,100:06B6D4&height=180&section=header&text=Garuka%20Maduhansa&fontSize=42&fontColor=ffffff&animation=twinkling&fontAlignY=38&desc=IT%20Student%20%7C%20Web%20%26%20Software%20Developer%20%7C%20UI%20Designer&descAlignY=58&descAlign=50" width="100%" alt="Garuka Maduhansa Banner" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:312E81,45:6D28D9,100:0891B2&height=200&section=header&text=Garuka%20Maduhansa&fontSize=44&fontColor=ffffff&animation=twinkling&fontAlignY=38&desc=ICT%20Undergraduate%20%7C%20Developer%20%7C%20Designer&descAlignY=60&descSize=17" width="100%" alt="Profile Banner" />
 
-<br />
+<br/>
 
-<!-- Typing SVG Animation -->
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=24&duration=2800&pause=800&color=7C3AED&center=true&vCenter=true&width=520&lines=Building+Clean+Web+%26+Software+Solutions;Crafting+Modern+UI%2FUX+Experiences;Exploring+Cloud+%26+Backend+Architectures" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=22&duration=3000&pause=900&color=A78BFA&center=true&vCenter=true&width=650&lines=Web+Development+%7C+Software+Development;UI%2FUX+Design+%7C+Graphic+Design;Turning+Ideas+Into+Digital+Experiences;Learning+Today%2C+Building+Tomorrow." alt="Typing Animation" />
 </a>
 
-<br />
+<br/><br/>
 
-<!-- Profile Views & Quick Badges -->
-<p>
-  <img src="https://komarev.com/ghpvc/?username=garukamaduhansa&label=Profile%20Views&color=7C3AED&style=for-the-badge" alt="Profile Views" />
-  <img src="https://img.shields.io/badge/Location-Sri%20Lanka-06B6D4?style=for-the-badge" alt="Location" />
-  <img src="https://img.shields.io/badge/Status-Open%20to%20Collaborate-10B981?style=for-the-badge" alt="Status" />
-</p>
+<img src="https://komarev.com/ghpvc/?username=garukamaduhansa&label=PROFILE%20VIEWS&color=7C3AED&style=for-the-badge" alt="Profile Views" />
+<img src="https://img.shields.io/badge/University-University%20of%20Vavuniya-0891B2?style=for-the-badge" alt="University" />
+<img src="https://img.shields.io/badge/Focus-Development%20%26%20Design-7C3AED?style=for-the-badge" alt="Focus" />
 
 </div>
 
 ---
 
-## 👨‍💻 About Me
+## 👋 About Me
 
-<img align="right" alt="Developer Coding Animation" width="380" src="https://user-images.githubusercontent.com/74038190/229223263-cf2e4b07-2615-4f87-9c38-e37600f8381a.gif" />
+<img align="right" width="340" src="https://user-images.githubusercontent.com/74038190/229223263-cf2e4b07-2615-4f87-9c38-e37600f8381a.gif" alt="Coding Animation" />
 
-- 🎓 **IT Student** passionate about full-stack web development, software engineering, and intuitive interface design.
-- 💻 **Web & Software Developer** focused on writing clean, maintainable code and building practical digital products.
-- 🎨 **UI Designer** turning complex workflows into clean, accessible, and visually balanced user experiences.
-- ☁️ **Cloud & Systems Learner** exploring deployment, infrastructure, and Linux environments.
-- 🌱 **Currently Learning:** Modern web architectures, API design, and cloud workflows.
-- 💬 **Ask me about:** Frontend/Backend development, UI/UX design, or collaborating on student/open-source projects.
+Hello! I'm **Garuka Maduhansa**, an enthusiastic Information and Communication Technology undergraduate at the **University of Vavuniya, Sri Lanka**.
 
-<br clear="right" />
+I am passionate about technology, creativity, and building digital experiences that combine functionality with attractive design.
+
+My interests go beyond programming. I enjoy exploring how technology and visual creativity can work together to solve real-world problems.
+
+- 🎓 BICT (Hons.) Undergraduate
+- 💻 Interested in Web & Software Development
+- 🎨 Passionate about UI/UX & Graphic Design
+- 🧩 Enjoy problem-solving and logical thinking
+- 🌱 Continuously learning new technologies
+- 🚀 Focused on developing practical skills through projects
+
+<br clear="right"/>
 
 ---
 
-## 🛠️ Tech Stack & Tools
+## 🎓 Education
+
+**Bachelor of Information and Communication Technology (Honours)**
+
+University of Vavuniya, Sri Lanka
+
+- Information Technology
+- Software Development
+- Programming Fundamentals
+- Data Structures & Algorithms
+- Database Management
+- UI/UX Design
+- Human-Computer Interaction
+
+---
+
+## 💻 Areas of Interest
+
+<div align="center">
+
+<table>
+<tr>
+<td align="center" width="50%">
+
+### 🌐 Web Development
+
+Creating responsive, functional and user-friendly websites using modern web technologies.
+
+</td>
+<td align="center" width="50%">
+
+### ⚙️ Software Development
+
+Developing logical solutions and applications while improving programming skills.
+
+</td>
+</tr>
+<tr>
+<td align="center" width="50%">
+
+### 🎨 UI/UX Design
+
+Designing intuitive interfaces and meaningful digital experiences with user needs in mind.
+
+</td>
+<td align="center" width="50%">
+
+### 🖌️ Graphic Design
+
+Exploring visual communication, branding, layouts and creative digital designs.
+
+</td>
+</tr>
+</table>
+
+</div>
+
+---
+
+## 🛠️ Skills & Technologies
+
+### 👨‍💻 Programming Languages
 
 <div align="left">
-
-### ⚙️ Backend & Programming
-<a href="https://skillicons.dev">
-  <img src="https://skillicons.dev/icons?i=c,php,java,py&perline=8" alt="Backend Languages" />
-</a>
-
-### 🎨 Frontend & UI
-<a href="https://skillicons.dev">
-  <img src="https://skillicons.dev/icons?i=html,css,js,figma,ps,ai&perline=8" alt="Frontend and Design Tools" />
-</a>
-
-### 🗄️ Databases & Cloud
-<a href="https://skillicons.dev">
-  <img src="https://skillicons.dev/icons?i=mysql,azure,aws,gcp,cloudflare&perline=8" alt="Databases and Cloud" />
-</a>
-
-### 🧰 Developer Environment & Tools
-<a href="https://skillicons.dev">
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,linux&perline=8" alt="Developer Tools" />
-</a>
-
+<img src="https://skillicons.dev/icons?i=java,cs,php,js" alt="Programming Languages" />
 </div>
+
+### 🌐 Web Technologies
+
+<div align="left">
+<img src="https://skillicons.dev/icons?i=html,css,js,php" alt="Web Technologies" />
+</div>
+
+### 🗄️ Database
+
+<div align="left">
+<img src="https://skillicons.dev/icons?i=mysql" alt="MySQL" />
+</div>
+
+### 🎨 UI/UX & Graphic Design
+
+<div align="left">
+<img src="https://skillicons.dev/icons?i=figma,ai" alt="Figma and Illustrator" />
+</div>
+
+### 🔧 Development Tools
+
+<div align="left">
+<img src="https://skillicons.dev/icons?i=git,github,vscode,visualstudio" alt="Development Tools" />
+</div>
+
+---
+
+## 🧠 What I'm Working On
+
+- 📚 Improving my programming and problem-solving skills.
+- 🌐 Developing responsive web interfaces.
+- ⚙️ Learning to build complete software solutions.
+- 🎨 Improving UI/UX and visual design skills.
+- 🗃️ Practising database design and management.
+- 🚀 Building a strong professional portfolio.
+
+---
+
+## 🎯 My Goals
+
+- Become a professional Web Developer.
+- Grow as a Software Developer.
+- Build creative and user-friendly digital products.
+- Develop strong UI/UX and Graphic Design skills.
+- Gain real-world project experience.
+- Continue learning and exploring new technologies.
 
 ---
 
@@ -70,41 +159,46 @@
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=garukamaduhansa&theme=tokyonight&show_icons=true&include_all_commits=true&count_private=true&hide_border=true" height="170" alt="Garuka's GitHub Stats" />
-<img src="https://streak-stats.demolab.com/?user=garukamaduhansa&theme=tokyonight&hide_border=true" height="170" alt="Garuka's GitHub Streak" />
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=garukamaduhansa&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub Statistics" />
 
-<br /><br />
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=garukamaduhansa&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=garukamaduhansa&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
+<br/><br/>
 
-<br /><br />
+<img width="65%" src="https://streak-stats.demolab.com?user=garukamaduhansa&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=garukamaduhansa&custom_title=Garuka's%20Contribution%20Activity&bg_color=1a1b27&color=7aa2f7&line=bb9af7&point=7dcfff&area_color=7aa2f7&title_color=c0caf5&area=true&hide_border=true" width="100%" alt="Garuka's Activity Graph" />
+<br/><br/>
 
 </div>
 
 ---
 
-## 🤝 Connect With Me
+## 🤝 Let's Connect
 
 <div align="center">
 
-<a href="https://linkedin.com/in/garukamaduhansa" target="_blank">
-  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-</a>
-<a href="https://twitter.com/garukamaduhansa" target="_blank">
-  <img src="https://img.shields.io/badge/X%20(Twitter)-000000?style=for-the-badge&logo=x&logoColor=white" alt="Twitter" />
-</a>
-<a href="https://instagram.com/garukamaduhansa" target="_blank">
-  <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
-</a>
-<a href="https://fb.com/garukamaduhansa" target="_blank">
-  <img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook" />
+<a href="https://github.com/garukamaduhansa">
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
 </a>
 
-<br /><br />
+<a href="https://linkedin.com/in/garukamaduhansa">
+<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+</a>
 
-<!-- Animated Footer Wave -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:4F46E5,50:7C3AED,100:06B6D4&height=110&section=footer" width="100%" alt="Footer Wave" />
+<a href="https://instagram.com/garukamaduhansa">
+<img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
+</a>
+
+<a href="https://fb.com/garukamaduhansa">
+<img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook" />
+</a>
+
+<br/><br/>
+
+### 💜 Thanks for visiting my GitHub profile!
+
+*Keep Learning. Keep Creating. Keep Building.*
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:312E81,45:6D28D9,100:0891B2&height=120&section=footer" width="100%" alt="Footer Banner" />
 
 </div>
