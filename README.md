@@ -59,7 +59,7 @@
 - Tools
 <p align="left">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=git,github,ps,ai,vscode,linux," />
+    <img src="https://skillicons.dev/icons?i=git,github,ps,ai,vscode,linux,figma" />
   </a>
 </p>
 
