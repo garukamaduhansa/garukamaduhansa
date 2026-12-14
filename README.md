@@ -1,96 +1,92 @@
-  ![header](https://user-images.githubusercontent.com/59575502/127335491-fdba1874-e943-4d3c-ab8c-678ffe22f8b8.png)
-<h1 align="center">Hello 👋<br> 
-  I'm Garuka Maduhansa</h1>
-  
+
 <div align="center">
-  <img src="https://techstack-generator.vercel.app/java-icon.svg" alt="icon" width="50" height="50" />
-  <img src="https://techstack-generator.vercel.app/python-icon.svg" alt="icon" width="50" height="50" />
-  <img src="https://techstack-generator.vercel.app/ts-icon.svg" alt="icon" width="50" height="50" />
-  <img src="https://techstack-generator.vercel.app/js-icon.svg" alt="icon"width="50" height="50" />
-  <img src="https://techstack-generator.vercel.app/react-icon.svg" alt="icon" width="50" height="50" />
- <img src="https://techstack-generator.vercel.app/mysql-icon.svg" alt="icon" width="50" height="50" />
-  <img src="https://techstack-generator.vercel.app/docker-icon.svg" alt="icon" width="50" height="50" />
-  <img src="https://techstack-generator.vercel.app/aws-icon.svg" alt="icon" width="50" height="50" />
-  <img src="https://techstack-generator.vercel.app/github-icon.svg" alt="icon" width="50" height="50" />
-  <img src="https://techstack-generator.vercel.app/prettier-icon.svg" alt="icon" width="50" height="50" />
-  <img src="https://techstack-generator.vercel.app/restapi-icon.svg" alt="icon" width="50" height="50" />
-  <img src="https://techstack-generator.vercel.app/graphql-icon.svg" alt="icon" width="50" height="50" />
-</div>
 
-<img src="https://i.imgur.com/dBaSKWF.gif" height="50" width="100%">
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1D4ED8,100:06B6D4&height=210&section=header&text=Garuka%20Maduhansa&fontSize=42&fontColor=FFFFFF&fontAlignY=38&desc=ICT%20Undergraduate%20%7C%20Aspiring%20Developer%20%26%20Designer&descAlignY=58&descSize=16" width="100%" alt="Profile banner" />
 
-<div>
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=500&size=25&duration=3000&pause=100&color=0BE327&width=435&lines=IT+Student;Web+%26+Software+Developer;UI+Designer" alt="Typing SVG" /></a>
-<div>
+### Building digital experiences through code and creativity.
 
-<img align="right" alt="Coding" width="500" src="https://user-images.githubusercontent.com/74038190/229223263-cf2e4b07-2615-4f87-9c38-e37600f8381a.gif">
-<br><br>
-
-<h3 align="left">Languages and Tools:</h3>
-
-- Backend
-<p align="left">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=c,php,java,py" />
-  </a>
-</p>
-
-- Frontend
-<p align="left">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=html,css,js" />
-  </a>
-</p>
-
-- Database
-<p align="left">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=mysql" />
-  </a>
-</p>
-
-- Cloud Servers
-<p align="left">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=azure,aws,gcp,cloudflare" />
-  </a>
-</p>
-
-- Tools
-<p align="left">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=git,github,ps,ai,vscode,linux," />
-  </a>
-</p>
-
-<br/>
-
-<img src="https://i.imgur.com/dBaSKWF.gif" height="20" width="100%">
-
-
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=garukamaduhansa&label=Profile%20views&color=0e75b6&style=flat" alt="garukamaduhansa" /> </p>
-
-
-<h3 align="left">GitHub Stats:</h3>
-<div align="center">
- 
-![Garuka's GitHub stats](https://github-readme-stats.vercel.app/api?username=garukamaduhansa\&theme=midnight-purple\&show_icons=true\&show=reviews,prs_merged,prs_merged_percentage\&hide=contribs,issues)
-
-[![GitHub Streak](https://streak-stats.demolab.com/?user=garukamaduhansa&theme=midnight-purple)](https://git.io/streak-stats)
+<a href="https://github.com/garukamaduhansa"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
+<a href="https://maintenx.freedev.app/"><img src="https://img.shields.io/badge/Live_Project-MaintenX-0EA5E9?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>
 
 </div>
 
-<h3 align="left">Activity:</h3>
+---
 
-![Garuka's Graph](https://github-readme-activity-graph.vercel.app/graph?username=supuna97&custom_title=Garuka's%20GitHub%20Activity%20Graph&bg_color=0D1117&color=7F3FBF&line=7F3FBF&point=7F3FBF&area_color=FFFFFF&title_color=FFFFFF&area=true)
-<br><br>
+## 👋 About Me
 
-<img src="https://i.imgur.com/dBaSKWF.gif" height="50" width="100%">
+I'm **Garuka Maduhansa**, an Information and Communication Technology undergraduate at the **University of Vavuniya, Sri Lanka**.
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://twitter.com/garukamaduhansa" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="garukamaduhansa" height="30" width="40" /></a>
-<a href="https://linkedin.com/in/garuka maduhansa" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="garuka maduhansa" height="30" width="40" /></a>
-<a href="https://fb.com/garuka maduhansa" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/facebook.svg" alt="garuka maduhansa" height="30" width="40" /></a>
-<a href="https://instagram.com/garuka maduhansa" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="garuka maduhansa" height="30" width="40" /></a>
-</p>
+I'm interested in combining technology and creativity to build useful, user-friendly digital experiences. My interests include **Web Development, UI/UX Design, and Graphic Design**.
+
+- 🎓 Studying BICT (Hons.) at the University of Vavuniya
+- 💻 Learning and building with web technologies and programming languages
+- 🎨 Interested in user interface design and visual communication
+- 🚀 Enjoy turning ideas into practical projects
+- 🌱 Always learning, experimenting, and improving
+
+---
+
+## 🧰 Technologies & Tools
+
+<div align="center">
+
+**Programming & Web**
+
+<img src="https://skillicons.dev/icons?i=html,css,js,php,cs,java,mysql" />
+
+**Design & Development Tools**
+
+<img src="https://skillicons.dev/icons?i=figma,git,github,vscode" />
+
+</div>
+
+---
+
+## 🚀 Featured Project
+
+### [MaintenX – Vehicle Maintenance & Service Log](https://github.com/garukamaduhansa/maintenx-vehicle-maintenance-tracker)
+
+A web-based vehicle maintenance management system designed to help users organize vehicle details, record service history, monitor maintenance schedules, and track expenses.
+
+- 🚗 Vehicle registration and fleet management
+- 🔧 Service and repair history tracking
+- 📊 Maintenance health monitoring
+- 💰 Maintenance expense tracking
+- 📄 Vehicle summary reports
+- 🛠️ Admin dashboard
+
+**Built with:** PHP · MySQL · HTML · Tailwind CSS · JavaScript
+
+[![Live Demo](https://img.shields.io/badge/Visit_Live_Demo-0EA5E9?style=for-the-badge&logo=googlechrome&logoColor=white)](https://maintenx.freedev.app/)
+
+[![Source Code](https://img.shields.io/badge/View_Source_Code-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/garukamaduhansa/maintenx-vehicle-maintenance-tracker)
+
+---
+
+## 📊 GitHub Overview
+
+<div align="center">
+
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=garukamaduhansa&show_icons=true&hide_border=true&rank_icon=github&theme=tokyonight" />
+
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=garukamaduhansa&layout=compact&hide_border=true&theme=tokyonight" />
+
+<img src="https://streak-stats.demolab.com?user=garukamaduhansa&theme=tokyonight&hide_border=true" />
+
+</div>
+
+---
+
+## 🤝 Connect With Me
+
+<div align="center">
+
+<a href="https://github.com/garukamaduhansa"><img src="https://img.shields.io/badge/GitHub-Follow%20me-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
+
+<a href="https://maintenx.freedev.app/"><img src="https://img.shields.io/badge/Project-Explore%20MaintenX-0EA5E9?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>
+
+<i>Thanks for visiting my profile! Feel free to explore my repositories.</i>
+
+</div>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1D4ED8,100:06B6D4&height=100&section=footer" width="100%" />
