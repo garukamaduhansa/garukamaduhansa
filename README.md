@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:18181B,45:581C87,100:0E7490&height=210&section=header&text=GARUKA%20MADUHANSA&fontSize=42&fontColor=FFFFFF&animation=twinkling&fontAlignY=38&desc=ICT%20UNDERGRADUATE%20%7C%20DEVELOPER%20%7C%20UI%2FUX%20%26%20GRAPHIC%20DESIGNER&descAlignY=62&descSize=15" width="100%" alt="Profile Banner" />
+<img src="./assets/banner.jpg" width="100%" alt="Profile Banner" />
 
 <br/>
 
