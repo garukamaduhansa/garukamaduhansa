@@ -1,4 +1,3 @@
-
 <div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:312E81,45:6D28D9,100:0891B2&height=200&section=header&text=Garuka%20Maduhansa&fontSize=44&fontColor=ffffff&animation=twinkling&fontAlignY=38&desc=ICT%20Undergraduate%20%7C%20Developer%20%7C%20Designer&descAlignY=60&descSize=17" width="100%" alt="Profile Banner" />
@@ -130,6 +129,28 @@ Exploring visual communication, branding, layouts and creative digital designs.
 <div align="left">
 <img src="https://skillicons.dev/icons?i=git,github,vscode,visualstudio" alt="Development Tools" />
 </div>
+
+---
+
+## 🚀 Featured Live Project — PrimePixel
+
+<div align="center">
+
+**Creative Graphic Design Studio & Digital Printing Portal**
+
+<a href="https://primepixel.freedev.app/" target="_blank">
+<img src="https://img.shields.io/badge/Live_Demo-PrimePixel-FF2E93?style=for-the-badge&logo=googlechrome&logoColor=white" alt="PrimePixel Live Demo" />
+</a>
+<a href="https://github.com/garukamaduhansa/primepixel-design-print-portal">
+<img src="https://img.shields.io/badge/Source_Code-GitHub-8B5CF6?style=for-the-badge&logo=github&logoColor=white" alt="PrimePixel GitHub Repo" />
+</a>
+
+</div>
+
+- 📐 **Instant Print Calculator:** Live sq.ft quotation calculator supporting Feet (`ft`) / Inches (`in`) and `4-Pass` / `6-Pass` quality rates.
+- 🛍️ **Service Catalog & Orders:** Category filtering, customer order tracking, and WhatsApp order dispatch.
+- 🛡️ **Admin Control Center:** Multi-filter order management, drag-and-drop service sorting, dynamic rates, and inquiry notifications.
+- 🔗 **Live Link:** [https://primepixel.freedev.app/](https://primepixel.freedev.app/)
 
 ---
 
