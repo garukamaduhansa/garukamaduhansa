@@ -1,18 +1,19 @@
 <div align="center">
 
 <img src="./assets/banner.jpg" width="100%" alt="Profile Banner" />
+
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=700&size=21&duration=2800&pause=800&color=C084FC&center=true&vCenter=true&width=720&lines=WEB+%26+SOFTWARE+DEVELOPMENT;UI%2FUX+%26+VISUAL+DESIGN;CRAFTING+BOLD+DIGITAL+EXPERIENCES;LEARNING+TODAY+%E2%80%A2+BUILDING+TOMORROW" alt="Typing Animation" />
+  <img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=700&size=21&height=36&duration=2800&pause=800&color=C084FC&center=true&vCenter=true&width=720&lines=WEB+%26+SOFTWARE+DEVELOPMENT;UI%2FUX+%26+VISUAL+DESIGN;CRAFTING+BOLD+DIGITAL+EXPERIENCES;LEARNING+TODAY+%E2%80%A2+BUILDING+TOMORROW" alt="Typing Animation" />
 </a>
 
-<br/><br/>
-
-<img src="https://komarev.com/ghpvc/?username=garukamaduhansa&label=PROFILE+VIEWS&color=7C3AED&style=for-the-badge" alt="Profile Views" />
-<img src="https://img.shields.io/badge/UNIVERSITY+OF+VAVUNIYA-BICT+(HONS.)-0891B2?style=for-the-badge" alt="University" />
-<img src="https://img.shields.io/badge/FOCUS-DEV+%26+DESIGN-9333EA?style=for-the-badge" alt="Focus" />
+<p>
+  <strong>🎓 BICT (Hons.) Undergraduate</strong> &nbsp;•&nbsp;
+  <strong>🏛️ University of Vavuniya</strong> &nbsp;•&nbsp;
+  <strong>⚡ Dev & Design</strong> &nbsp;•&nbsp;
+  <img src="https://komarev.com/ghpvc/?username=garukamaduhansa&label=VIEWS&color=7C3AED&style=flat-square" alt="Profile Views" align="absmiddle" />
+</p>
 
 </div>
-
 ---
 
 ## 👋 About Me
